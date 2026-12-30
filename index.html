@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uday Sai Kumar Mangi — Security Engineer</title>
+  <meta name="description" content="Portfolio of Mangi Uday Sai Kumar — Security Engineer specializing in Web Application Security & VAPT." />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        document.documentElement.classList.remove('light', 'dark');
+        document.documentElement.classList.add(saved === 'dark' ? 'dark' : 'light');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="brand">USK<span>.</span></a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Work</a>
+        <a href="#certs">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Switch theme" title="Switch theme">
+          <svg class="i-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></svg>
+          <svg class="i-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#contact" class="btn btn--primary btn--sm">Hire me</a>
+        <button class="icon-btn nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <p class="status reveal"><span class="status__dot"></span> Open to Security Engineer / VAPT roles</p>
+
+            <h1 class="hero__title reveal">
+              Uday Sai Kumar <span class="accent">Mangi</span>
+            </h1>
+
+            <p class="hero__role reveal">
+              <span class="hero__base">Security Engineer</span><span class="hero__sep" aria-hidden="true">·</span><span class="typed" id="typed"></span><span class="caret" aria-hidden="true"></span>
+            </p>
+
+            <p class="hero__lede reveal">
+              Security Engineer specialising in <strong>Web Application Security</strong> and
+              <strong>VAPT</strong> — testing applications against the OWASP Top 10, exploiting
+              what I find, and reporting it so teams can fix it fast.
+            </p>
+
+            <div class="hero__actions reveal">
+              <a href="#projects" class="btn btn--primary">
+                View my work
+                <svg class="btn__arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#contact" class="btn btn--ghost">Get in touch</a>
+            </div>
+
+            <div class="socials reveal">
+              <a href="https://github.com/mangiudaysaikumar" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.94c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.79 1.2 1.79 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.05.78 2.12v3.14c0 .31.2.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://linkedin.com/in/mangiudaysaikumar" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://tryhackme.com/p/mangiudaysaikumar" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20 6v6c0 5-3.4 8.4-8 9.5-4.6-1.1-8-4.5-8-9.5V6l8-3.5Z"/></svg>
+                <span>TryHackMe</span>
+              </a>
+              <a href="https://profile.hackthebox.com/profile/019e4384-fc69-70bf-b167-813bf525c58d" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7L12 2.5Z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v10"/></svg>
+                <span>Hack The Box</span>
+              </a>
+              <a href="mailto:mangiudaysaikumar@gmail.com">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero__media reveal">
+            <div class="portrait is-cutout">
+              <img src="assets/profile-cutout.png" alt="Portrait of Uday Sai Kumar Mangi" />
+            </div>
+          </figure>
+        </div>
+
+        <ul class="facts reveal">
+          <li>
+            <a href="#certs">
+              <span class="fact__num" data-target="4">0</span>
+              <span class="fact__label">Certifications</span>
+            </a>
+          </li>
+          <li>
+            <a href="#projects">
+              <span class="fact__num" data-target="2">0</span>
+              <span class="fact__label">Security projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="#experience">
+              <span class="fact__num" data-target="2">0</span>
+              <span class="fact__label">Months internship</span>
+            </a>
+          </li>
+          <li>
+            <a href="#achievements">
+              <span class="fact__num" data-target="3">0</span>
+              <span class="fact__label">Hackathons &amp; awards</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div class="col-head reveal">
+          <p class="kicker">About</p>
+          <h2 class="section__title">Security engineering, end&nbsp;to&nbsp;end.</h2>
+        </div>
+
+        <div class="col-body">
+          <div class="prose reveal">
+            <p>
+              I'm <strong>Uday Sai Kumar Mangi</strong>, a <strong>Security Engineer</strong>
+              based in <strong>Hyderabad, India</strong>. I work across the offensive side of
+              security — reconnaissance, exploitation and clear, actionable reporting — with a
+              focus on web applications.
+            </p>
+            <p>
+              I recently completed a <strong>Cyber Security internship at Supraja Technologies</strong>,
+              where I ran <strong>Web Application VAPT</strong>. I hold certifications from
+              <strong>TryHackMe</strong> and <strong>TCM Security</strong>, and I'm currently pursuing a
+              B.Tech in Computer Science (AI &amp; ML).
+            </p>
+          </div>
+
+          <dl class="deflist reveal">
+            <div>
+              <dt>Location</dt>
+              <dd>Hyderabad, India</dd>
+            </div>
+            <div>
+              <dt>Education</dt>
+              <dd>B.Tech CSE (AI &amp; ML) — Vardhaman College of Engineering</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Web Application Security &amp; VAPT</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Open to Security Engineer / VAPT Analyst roles</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="head reveal">
+          <p class="kicker">Skills</p>
+          <h2 class="section__title">The toolkit</h2>
+          <p class="lede">What I work with across offensive testing, defensive monitoring, tooling and systems.</p>
+        </div>
+
+        <div class="skills">
+          <article class="skill reveal">
+            <div class="skill__intro">
+              <h3>Offensive security</h3>
+              <p>Hands-on testing of live applications against the OWASP Top 10.</p>
+            </div>
+            <ul class="chips">
+              <li>Web App VAPT</li>
+              <li>SQL Injection</li>
+              <li>Reconnaissance</li>
+              <li>Privilege Escalation</li>
+            </ul>
+          </article>
+
+          <article class="skill reveal">
+            <div class="skill__intro">
+              <h3>Defensive security</h3>
+              <p>Monitoring, triage and response on the blue-team side.</p>
+            </div>
+            <ul class="chips">
+              <li>SIEM (Splunk)</li>
+              <li>Log Analysis</li>
+              <li>Incident Response</li>
+              <li>Firewalls / IDS</li>
+            </ul>
+          </article>
+
+          <article class="skill reveal">
+            <div class="skill__intro">
+              <h3>Security tooling</h3>
+              <p>The day-to-day kit for discovery, exploitation and validation.</p>
+            </div>
+            <ul class="chips">
+              <li>Burp Suite</li>
+              <li>Nmap</li>
+              <li>Wireshark</li>
+              <li>Metasploit</li>
+              <li>SQLmap</li>
+              <li>Gobuster</li>
+              <li>Nessus</li>
+              <li>Hydra</li>
+              <li>John the Ripper</li>
+              <li>Hashcat</li>
+            </ul>
+          </article>
+
+          <article class="skill reveal">
+            <div class="skill__intro">
+              <h3>Programming &amp; systems</h3>
+              <p>Scripting, platforms and the foundations underneath.</p>
+            </div>
+            <ul class="chips">
+              <li>Python</li>
+              <li>SQL</li>
+              <li>Bash</li>
+              <li>Linux</li>
+              <li>Kali Linux</li>
+              <li>Windows</li>
+              <li>TCP/IP</li>
+              <li>Git</li>
+              <li>PyTorch</li>
+              <li>FastAPI</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="head reveal">
+          <p class="kicker">Experience</p>
+          <h2 class="section__title">Where I've worked</h2>
+        </div>
+
+        <div class="entry reveal">
+          <div class="entry__meta">
+            <p class="entry__date">May — July 2026</p>
+            <p class="entry__org">Supraja Technologies</p>
+            <p class="entry__note">Vijayawada · on-site</p>
+          </div>
+
+          <div class="entry__body">
+            <h3>Cyber Security Intern</h3>
+            <ul class="bullets">
+              <li>Performed <strong>Web Application Vulnerability Assessment &amp; Penetration Testing</strong> on live applications.</li>
+              <li>Identified and documented security flaws across <strong>OWASP Top 10</strong> categories.</li>
+              <li>Used Burp Suite, Nmap and SQLmap to discover and validate vulnerabilities.</li>
+              <li>Delivered a security project to complete the internship (certified 25 July 2026).</li>
+            </ul>
+            <div class="entry__actions">
+              <button type="button" class="btn btn--ghost btn--sm" data-title="Internship Completion Certificate — Supraja Technologies" data-images="assets/certs/supraja-completion.jpg">Completion certificate</button>
+              <button type="button" class="btn btn--ghost btn--sm" data-title="Internship Offer Letter — Supraja Technologies" data-images="assets/certs/offer-letter.jpg">Offer letter</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="head reveal">
+          <p class="kicker">Work</p>
+          <h2 class="section__title">Things I've built</h2>
+        </div>
+
+        <ul class="projects">
+          <li>
+            <a class="project reveal" href="https://github.com/mangiudaysaikumar" target="_blank" rel="noopener">
+              <span class="project__index">01</span>
+              <span class="project__body">
+                <span class="project__title">USB Physical Security Console<span class="arrow" aria-hidden="true">↗</span></span>
+                <span class="project__desc">
+                  A desktop app that watches USB ports and detects plug/unplug events in real time,
+                  alerting the admin when a device appears on a port marked as disabled.
+                </span>
+                <ul class="bullets bullets--sm">
+                  <li>Password-protected admin actions with SHA-256 hashing</li>
+                  <li>Admin key delivery over SMTP</li>
+                  <li>Event logging with a hardware simulator and unit tests</li>
+                </ul>
+                <span class="chips chips--sm">
+                  <span>Python</span><span>CustomTkinter</span><span>SQLite</span>
+                </span>
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a class="project reveal" href="https://github.com/mangiudaysaikumar" target="_blank" rel="noopener">
+              <span class="project__index">02</span>
+              <span class="project__body">
+                <span class="project__title">Hybrid Crop Yield Predictor<span class="arrow" aria-hidden="true">↗</span></span>
+                <span class="project__desc">
+                  A deep-learning prototype for maize and potato yield prediction that combines a CNN,
+                  an LSTM and a feed-forward network, served through a FastAPI web app.
+                </span>
+                <ul class="bullets bullets--sm">
+                  <li>Spatiotemporal model architecture (CNN + LSTM + FFN)</li>
+                  <li>FastAPI backend with interactive inputs and result charts</li>
+                  <li>Paper presented at the 5th IEEE ICONAT 2026</li>
+                </ul>
+                <span class="chips chips--sm">
+                  <span>Python</span><span>PyTorch</span><span>FastAPI</span>
+                </span>
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a class="project reveal" href="https://github.com/mangiudaysaikumar/SentinelX" target="_blank" rel="noopener">
+              <span class="project__index">03</span>
+              <span class="project__body">
+                <span class="project__title">SentinelX — SIEM Detection Platform<span class="arrow" aria-hidden="true">↗</span></span>
+                <span class="project__desc">
+                  A local, educational SIEM platform that ingests security events, normalises
+                  Windows/Linux-style logs into SQLite, and raises scored alerts through built-in
+                  detection rules.
+                </span>
+                <ul class="bullets bullets--sm">
+                  <li>Detection rules for failed logins, suspicious PowerShell and privilege escalation</li>
+                  <li>Brute-force correlation by source IP + username in a rolling window</li>
+                  <li>JSONL ingestion, severity scoring, alert triage and a synthetic event generator</li>
+                </ul>
+                <span class="chips chips--sm">
+                  <span>Python</span><span>Streamlit</span><span>SQLite</span><span>Pandas</span>
+                </span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Credentials ===== -->
+    <section id="certs" class="section">
+      <div class="container">
+        <div class="head reveal">
+          <p class="kicker">Credentials</p>
+          <h2 class="section__title">Certifications &amp; achievements</h2>
+          <p class="lede">Select any row to open the certificate.</p>
+        </div>
+
+        <h3 class="group-label reveal">Certifications</h3>
+        <ul class="rows">
+          <li>
+            <button type="button" class="row reveal"
+                    data-title="TryHackMe — Pre Security (SEC0)"
+                    data-images="assets/certs/tryhackme-sec0.jpg">
+              <span class="row__thumb"><img src="assets/certs/tryhackme-sec0.jpg" alt="TryHackMe Pre Security certificate" loading="lazy" /></span>
+              <span class="row__body">
+                <span class="row__title">Pre Security (SEC0)</span>
+                <span class="row__sub">TryHackMe · Nov 2026</span>
+                <span class="row__note">ID: THM-6b0c61cec1569c169502f523</span>
+              </span>
+              <span class="row__cta">Open <span class="arrow" aria-hidden="true">↗</span></span>
+            </button>
+          </li>
+
+          <li>
+            <div class="row row--pending reveal">
+              <span class="row__thumb row__thumb--empty" aria-hidden="true">⏳</span>
+              <span class="row__body">
+                <span class="row__title">Cyber Security 101 (SEC1)</span>
+                <span class="row__sub">TryHackMe · Dec 2026</span>
+                <span class="row__note">Certificate pending review</span>
+              </span>
+            </div>
+          </li>
+
+          <li>
+            <button type="button" class="row reveal"
+                    data-title="TCM Security — Practical Ethical Hacking"
+                    data-images="assets/certs/ethical-hacking.jpg,assets/certs/tcm-security.jpg">
+              <span class="row__thumb"><img src="assets/certs/ethical-hacking.jpg" alt="TCM Security Practical Ethical Hacking certificate" loading="lazy" /></span>
+              <span class="row__body">
+                <span class="row__title">Practical Ethical Hacking</span>
+                <span class="row__sub">TCM Security · Nov 2026 · 20 CEU hours</span>
+                <span class="row__note">2 certificates</span>
+              </span>
+              <span class="row__cta">Open <span class="arrow" aria-hidden="true">↗</span></span>
+            </button>
+          </li>
+
+          <li>
+            <button type="button" class="row reveal"
+                    data-title="Cyber Security Internship — Supraja Technologies"
+                    data-images="assets/certs/supraja-completion.jpg">
+              <span class="row__thumb"><img src="assets/certs/supraja-completion.jpg" alt="Supraja Technologies internship certificate" loading="lazy" /></span>
+              <span class="row__body">
+                <span class="row__title">Cyber Security Internship</span>
+                <span class="row__sub">Supraja Technologies · Jul 2026</span>
+                <span class="row__note">Web Application VAPT</span>
+              </span>
+              <span class="row__cta">Open <span class="arrow" aria-hidden="true">↗</span></span>
+            </button>
+          </li>
+        </ul>
+
+        <h3 class="group-label reveal" id="achievements">Achievements</h3>
+        <ul class="rows">
+          <li>
+            <button type="button" class="row reveal"
+                    data-title="Certificate of Excellence — Supraja Technologies"
+                    data-images="assets/certs/excellence.jpg">
+              <span class="row__thumb row__thumb--icon" aria-hidden="true">🏆</span>
+              <span class="row__body">
+                <span class="row__title">Best Student — Hackathon</span>
+                <span class="row__sub">Ethical Hacking &amp; Cyber Security Hackathon · Supraja Technologies · March 2026</span>
+              </span>
+              <span class="row__cta">Open <span class="arrow" aria-hidden="true">↗</span></span>
+            </button>
+          </li>
+
+          <li>
+            <button type="button" class="row reveal"
+                    data-title="IEEE ICONAT 2026 — Paper Presentation"
+                    data-images="assets/certs/ieee-1728.jpg">
+              <span class="row__thumb row__thumb--icon" aria-hidden="true">📄</span>
+              <span class="row__body">
+                <span class="row__title">IEEE Paper Presentation</span>
+                <span class="row__sub">“Hybrid Yield Predictor” · 5th IEEE ICONAT 2026 · Sept 2026</span>
+              </span>
+              <span class="row__cta">Open <span class="arrow" aria-hidden="true">↗</span></span>
+            </button>
+          </li>
+
+          <li>
+            <button type="button" class="row reveal"
+                    data-title="Offensive Security Workshop — Certificate of Participation"
+                    data-images="assets/certs/participation.jpg">
+              <span class="row__thumb row__thumb--icon" aria-hidden="true">🎓</span>
+              <span class="row__body">
+                <span class="row__title">Offensive Security Workshop</span>
+                <span class="row__sub">2-day workshop + 1-day hackathon on Ethical Hacking &amp; Exploitation Tools · Vardhaman College · March 2026</span>
+              </span>
+              <span class="row__cta">Open <span class="arrow" aria-hidden="true">↗</span></span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section">
+      <div class="container grid-2">
+        <div class="col-head reveal">
+          <p class="kicker">Contact</p>
+          <h2 class="section__title">Let's connect</h2>
+          <p class="lede">
+            Looking for a Security Engineer or VAPT Analyst — or just want to talk cybersecurity?
+            Feel free to reach out.
+          </p>
+
+          <dl class="deflist">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:mangiudaysaikumar@gmail.com">mangiudaysaikumar@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+917285980251">+91 72859 80251</a></dd>
+            </div>
+            <div>
+              <dt>LinkedIn</dt>
+              <dd><a href="https://linkedin.com/in/mangiudaysaikumar" target="_blank" rel="noopener">linkedin.com/in/mangiudaysaikumar</a></dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Hyderabad, India</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="col-body">
+          <form class="form reveal" id="contactForm" novalidate>
+            <div class="form__row">
+              <label class="field">
+                <span class="field__label">Name</span>
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label class="field">
+                <span class="field__label">Email</span>
+                <input type="email" name="email" placeholder="you@company.com" required />
+              </label>
+            </div>
+            <label class="field">
+              <span class="field__label">Subject</span>
+              <input type="text" name="subject" placeholder="What's this about?" />
+            </label>
+            <label class="field">
+              <span class="field__label">Message</span>
+              <textarea name="message" rows="5" placeholder="Tell me a bit about the role or project…" required></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary">Send message</button>
+            <p class="form__note" id="formSuccess" role="status" hidden>✓ Thanks — your message is ready to send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="brand">USK<span>.</span></a>
+      <p class="footer__note">© <span id="year"></span> Uday Sai Kumar Mangi</p>
+      <a href="#home" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ===== Lightbox ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate viewer" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous" hidden>‹</button>
+    <figure class="lightbox__content">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption>
+        <span id="lightboxCaption"></span>
+        <span class="lightbox__counter" id="lightboxCounter" hidden></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next" hidden>›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
